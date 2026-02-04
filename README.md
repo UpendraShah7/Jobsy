@@ -11,4 +11,4 @@ Jobsy is a modern and user-friendly job portal website template designed to conn
 - Figma
 
 🔗 Design Reference
-(https://www.figma.com/community/file/1600910742616536659)
+https://www.figma.com/community/file/1600910742616536659
